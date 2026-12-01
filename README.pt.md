@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-skill-pack-security-hero-en-dark.webp">
-  <img src="docs/assets/dsh-skill-pack-security-hero-en-light.webp" width="100%" alt="Banner do dsh-skill-pack-security: inspecione antes de instalar — nove verificações estáticas se agrupam em cinco dimensões ponderadas e terminam em um veredito PASS / WARN / FAIL, com um portão que só age em FAIL">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-hero-en-light.webp" width="100%" alt="Banner do dsh-skill-pack-security: inspecione antes de instalar — nove verificações estáticas se agrupam em cinco dimensões ponderadas e terminam em um veredito PASS / WARN / FAIL, com um portão que só age em FAIL">
 </picture>
 
 # dsh-skill-pack-security
@@ -48,11 +48,11 @@ owner/repo ──tarball (1x)──▶ plugin_vet ──▶ license · sbom · c
 ```
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-skill-pack-security-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-skill-pack-security-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-skill-pack-security: as nove verificações são agrupadas em cinco dimensões ponderadas (licença 0,25 · origem 0,20 · dependências 0,15 · scripts de build 0,25 · manutenção 0,15) e passam por uma escada de veredito — qualquer falha resulta em FAIL, pontuação geral abaixo de 60 resulta em WARN, caso contrário PASS — até o portão warn / deny">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-skill-pack-security: as nove verificações são agrupadas em cinco dimensões ponderadas (licença 0,25 · origem 0,20 · dependências 0,15 · scripts de build 0,25 · manutenção 0,15) e passam por uma escada de veredito — qualquer falha resulta em FAIL, pontuação geral abaixo de 60 resulta em WARN, caso contrário PASS — até o portão warn / deny">
 </picture>
 
-![dsh-skill-pack-security: execução real de terminal](docs/assets/dsh-skill-pack-security-demo.gif)
+![dsh-skill-pack-security: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
 
@@ -199,8 +199,8 @@ As mais de 3000 skills do ecossistema Claude Code provam o valor de distribuiç�
 ## Dados medidos
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-skill-pack-security-evidence-en-dark.webp">
-  <img src="docs/assets/dsh-skill-pack-security-evidence-en-light.webp" width="100%" alt="Gráfico de barras F1 do benchmark de amostras envenenadas do dsh-skill-pack-security: install-scripts 1.000, network-exfil 0.800, obfuscation 0.909, macro F1 0.903, micro F1 0.919">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-evidence-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-evidence-en-light.webp" width="100%" alt="Gráfico de barras F1 do benchmark de amostras envenenadas do dsh-skill-pack-security: install-scripts 1.000, network-exfil 0.800, obfuscation 0.909, macro F1 0.903, micro F1 0.919">
 </picture>
 
 A taxa de detecção, a taxa de falsos positivos e a F1 por classe sobre 38 amostras envenenadas (20 maliciosas, 18 benignas) estão publicadas em [`benchmark/RESULTS.md`](benchmark/RESULTS.md); regenere com `pnpm --dir provider run build && node benchmark/run.mjs` (sem dependências novas). O que se mede são as três verificações de padrões maliciosos do motor publicado — `installScriptsCheck`, `networkExfilCheck`, `obfuscationCheck`; só um veredito `fail` (o estado que bloqueia uma instalação na política `deny`) conta como detecção, um `warn` não conta. Recall micro 0.850, F1 macro 0.903, F1 micro 0.919 e zero falsos positivos. As três amostras não detectadas e a lacuna frente ao OSV/Socket estão escritas no RESULTS.md: essas heurísticas leem apenas a forma e não trazem base de vulnerabilidades, então a inteligência de CVE pertence à verificação `sbom` (precisa de `osv-scanner`/`npm audit`).

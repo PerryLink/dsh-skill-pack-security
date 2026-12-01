@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-skill-pack-security-hero-en-dark.webp">
-  <img src="docs/assets/dsh-skill-pack-security-hero-en-light.webp" width="100%" alt="dsh-skill-pack-security banner: inspect before install — nine static checks fold into five weighted dimensions, closing with a PASS / WARN / FAIL verdict and a gate that only applies on FAIL">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-hero-en-light.webp" width="100%" alt="dsh-skill-pack-security banner: inspect before install — nine static checks fold into five weighted dimensions, closing with a PASS / WARN / FAIL verdict and a gate that only applies on FAIL">
 </picture>
 
 # dsh-skill-pack-security
@@ -48,11 +48,11 @@ owner/repo ──tarball (once)──▶ plugin_vet ──▶ license · sbom ·
 ```
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-skill-pack-security-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-skill-pack-security-flow-v5-light.svg" width="100%" alt="dsh-skill-pack-security structure: nine checks merge into five weighted dimensions (license 0.25, source 0.20, dependencies 0.15, build-scripts 0.25, maintenance 0.15), then a verdict staircase — any failed check means FAIL, an overall score below 60 means WARN, otherwise PASS — and the warn / deny gate">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-flow-v5-light.svg" width="100%" alt="dsh-skill-pack-security structure: nine checks merge into five weighted dimensions (license 0.25, source 0.20, dependencies 0.15, build-scripts 0.25, maintenance 0.15), then a verdict staircase — any failed check means FAIL, an overall score below 60 means WARN, otherwise PASS — and the warn / deny gate">
 </picture>
 
-![dsh-skill-pack-security: real terminal run](docs/assets/dsh-skill-pack-security-demo.gif)
+![dsh-skill-pack-security: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 
@@ -199,8 +199,8 @@ The Claude Code ecosystem's 3000+ skills prove the distribution value of this sh
 ## Measured data
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-skill-pack-security-evidence-en-dark.webp">
-  <img src="docs/assets/dsh-skill-pack-security-evidence-en-light.webp" width="100%" alt="dsh-skill-pack-security poison-sample benchmark F1 bar chart: install-scripts 1.000, network-exfil 0.800, obfuscation 0.909, macro F1 0.903, micro F1 0.919">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-evidence-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-evidence-en-light.webp" width="100%" alt="dsh-skill-pack-security poison-sample benchmark F1 bar chart: install-scripts 1.000, network-exfil 0.800, obfuscation 0.909, macro F1 0.903, micro F1 0.919">
 </picture>
 
 The per-class detection rate / FPR / F1 over 38 poison samples (20 malicious, 18 benign) is published in [`benchmark/RESULTS.md`](benchmark/RESULTS.md); regenerate it with `pnpm --dir provider run build && node benchmark/run.mjs` (zero new dependencies). What is measured is the three malicious-pattern checks in the shipped engine — `installScriptsCheck`, `networkExfilCheck`, `obfuscationCheck`; only a `fail` verdict (the state that blocks an install under the `deny` policy) counts as a detection, a `warn` does not. Micro recall 0.850, macro F1 0.903, micro F1 0.919, zero false positives. The three missed samples and the gap against OSV/Socket are written out in RESULTS.md: these heuristics read shape only and carry no vulnerability database, so CVE intelligence belongs to the `sbom` check (needs `osv-scanner`/`npm audit`).

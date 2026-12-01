@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-skill-pack-security-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-skill-pack-security-hero-zh-light.webp" width="100%" alt="dsh-skill-pack-security 横幅：先验货，再安装——九个静态检查折进五个加权维度，输出 PASS / WARN / FAIL 判定，门禁只在 FAIL 时生效">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-hero-zh-light.webp" width="100%" alt="dsh-skill-pack-security 横幅：先验货，再安装——九个静态检查折进五个加权维度，输出 PASS / WARN / FAIL 判定，门禁只在 FAIL 时生效">
 </picture>
 
 # dsh-skill-pack-security
@@ -36,7 +36,7 @@ dsh plugin --profile <name> add dsh-skill-pack-security
 
 ## 它是什么
 
-![dsh-skill-pack-security 真实终端运行](docs/assets/dsh-skill-pack-security-demo.gif)
+![dsh-skill-pack-security 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -52,8 +52,8 @@ owner/repo ──tarball(1 次)──▶ plugin_vet ──▶ license · sbom ·
 ```
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-skill-pack-security-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-skill-pack-security-flow-v5-light.svg" width="100%" alt="dsh-skill-pack-security 结构图：九项检查按五个加权维度归并（许可证 0.25、来源 0.20、依赖 0.15、构建脚本 0.25、维护状态 0.15），经加权求和进入判定阶梯——任一检查失败即 FAIL、总分低于 60 为 WARN、否则 PASS——最后是 warn / deny 门禁">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-flow-v5-light.svg" width="100%" alt="dsh-skill-pack-security 结构图：九项检查按五个加权维度归并（许可证 0.25、来源 0.20、依赖 0.15、构建脚本 0.25、维护状态 0.15），经加权求和进入判定阶梯——任一检查失败即 FAIL、总分低于 60 为 WARN、否则 PASS——最后是 warn / deny 门禁">
 </picture>
 
 ## 三步上手
@@ -198,8 +198,8 @@ Claude Code 生态 3000+ 技能已经证明这种形态的分发价值。DSH 的
 ## 实测数据
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-skill-pack-security-evidence-zh-dark.webp">
-  <img src="docs/assets/dsh-skill-pack-security-evidence-zh-light.webp" width="100%" alt="dsh-skill-pack-security 投毒样本基准 F1 条形图：install-scripts 1.000、network-exfil 0.800、obfuscation 0.909、Macro F1 0.903、Micro F1 0.919">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-evidence-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-evidence-zh-light.webp" width="100%" alt="dsh-skill-pack-security 投毒样本基准 F1 条形图：install-scripts 1.000、network-exfil 0.800、obfuscation 0.909、Macro F1 0.903、Micro F1 0.919">
 </picture>
 
 38 个投毒样本（20 恶意 / 18 良性）的逐类检出率 / 误报率 / F1 见 [`benchmark/RESULTS.md`](benchmark/RESULTS.md)，可用 `pnpm --dir provider run build && node benchmark/run.mjs` 复现（零新依赖）。被测的是发布引擎里三项恶意模式检查——`installScriptsCheck`、`networkExfilCheck`、`obfuscationCheck`；判定为 `fail`（`deny` 策略下会阻断安装的那种状态）才算检出，`warn` 不计。整体 Micro 召回 0.850、Macro F1 0.903、Micro F1 0.919，误报 0。漏检的三个样本与"与 OSV/Socket 的差距"在 RESULTS.md 里逐条写明：这套启发式只看形状、没有漏洞库，CVE 情报属于 `sbom` 检查（需 `osv-scanner`/`npm audit`）。

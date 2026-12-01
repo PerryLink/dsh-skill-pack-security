@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-skill-pack-security-hero-en-dark.webp">
-  <img src="docs/assets/dsh-skill-pack-security-hero-en-light.webp" width="100%" alt="dsh-skill-pack-security बैनर: इंस्टॉल से पहले जाँच — नौ स्थिर जाँचें पाँच भारित आयामों में समाहित होकर PASS / WARN / FAIL निर्णय देती हैं, और गेट केवल FAIL पर लागू होता है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-hero-en-light.webp" width="100%" alt="dsh-skill-pack-security बैनर: इंस्टॉल से पहले जाँच — नौ स्थिर जाँचें पाँच भारित आयामों में समाहित होकर PASS / WARN / FAIL निर्णय देती हैं, और गेट केवल FAIL पर लागू होता है">
 </picture>
 
 # dsh-skill-pack-security
@@ -48,11 +48,11 @@ owner/repo ──tarball (1 बार)──▶ plugin_vet ──▶ license · 
 ```
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-skill-pack-security-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-skill-pack-security-flow-v5-light.svg" width="100%" alt="dsh-skill-pack-security संरचना: नौ जाँचें पाँच भारित आयामों (लाइसेंस 0.25 · स्रोत 0.20 · निर्भरताएँ 0.15 · बिल्ड स्क्रिप्ट 0.25 · रखरखाव 0.15) में समाहित होती हैं, फिर निर्णय सीढ़ी — कोई भी जाँच विफल हो तो FAIL, कुल स्कोर 60 से कम हो तो WARN, अन्यथा PASS — और अंत में warn / deny गेट">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-flow-v5-light.svg" width="100%" alt="dsh-skill-pack-security संरचना: नौ जाँचें पाँच भारित आयामों (लाइसेंस 0.25 · स्रोत 0.20 · निर्भरताएँ 0.15 · बिल्ड स्क्रिप्ट 0.25 · रखरखाव 0.15) में समाहित होती हैं, फिर निर्णय सीढ़ी — कोई भी जाँच विफल हो तो FAIL, कुल स्कोर 60 से कम हो तो WARN, अन्यथा PASS — और अंत में warn / deny गेट">
 </picture>
 
-![dsh-skill-pack-security का असली टर्मिनल रन](docs/assets/dsh-skill-pack-security-demo.gif)
+![dsh-skill-pack-security का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 
@@ -199,8 +199,8 @@ Claude Code इकोसिस्टम के 3000+ स्किल्स इ�
 ## मापे गए आँकड़े
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-skill-pack-security-evidence-en-dark.webp">
-  <img src="docs/assets/dsh-skill-pack-security-evidence-en-light.webp" width="100%" alt="dsh-skill-pack-security ज़हरीले नमूनों का बेंचमार्क F1 बार चार्ट: install-scripts 1.000, network-exfil 0.800, obfuscation 0.909, macro F1 0.903, micro F1 0.919">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-evidence-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-evidence-en-light.webp" width="100%" alt="dsh-skill-pack-security ज़हरीले नमूनों का बेंचमार्क F1 बार चार्ट: install-scripts 1.000, network-exfil 0.800, obfuscation 0.909, macro F1 0.903, micro F1 0.919">
 </picture>
 
 38 ज़हरीले नमूनों (20 दुर्भावनापूर्ण, 18 सामान्य) पर प्रति-वर्ग पहचान दर / FPR / F1 [`benchmark/RESULTS.md`](benchmark/RESULTS.md) में प्रकाशित है; `pnpm --dir provider run build && node benchmark/run.mjs` से पुनरुत्पादित करें (कोई नई निर्भरता नहीं)। जो मापा जाता है वे प्रकाशित इंजन की तीन दुर्भावनापूर्ण-पैटर्न जाँचें हैं — `installScriptsCheck`, `networkExfilCheck`, `obfuscationCheck`; केवल `fail` निर्णय (वह स्थिति जो `deny` नीति में इंस्टॉल रोकती है) पहचान गिना जाता है, `warn` नहीं। Micro recall 0.850, macro F1 0.903, micro F1 0.919 और शून्य गलत-सकारात्मक। तीन छूटे नमूने और OSV/Socket से दूरी RESULTS.md में लिखी है: ये heuristics केवल आकार पढ़ते हैं और इनके पास भेद्यता डेटाबेस नहीं है, इसलिए CVE सूचना `sbom` जाँच की है (उसे `osv-scanner`/`npm audit` चाहिए)।
