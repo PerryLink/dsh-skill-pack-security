@@ -96,5 +96,29 @@
     "type": "individual",
     "url": "https://github.com/sponsors/PerryLink"
   },
-  "icon": "icon.svg"
+  "icon": "icon.svg",
+  "author": {
+    "name": "PerryLink",
+    "url": "https://github.com/PerryLink"
+  },
+  "files": [
+    "provider",
+    "skills",
+    "skills-en",
+    "docs",
+    "scripts",
+    "VERSION",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "README.es.md",
+    "README.pt.md",
+    "README.hi.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "PRIVACY.md",
+    "SECURITY.md",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE"
+  ]
 }
