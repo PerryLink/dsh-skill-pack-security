@@ -62,6 +62,7 @@ function runCommand(bin: string, args: string[], cwd: string | undefined, timeou
       if (settled) return
       settled = true
       clearTimeout(timer)
+      signal?.removeEventListener('abort', onAbort)
       resolve({ code, stdout, stderr })
     }
     const timer = setTimeout(() => {
