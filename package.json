@@ -103,6 +103,7 @@
   },
   "files": [
     "provider",
+    "provider/lib",
     "skills",
     "skills-en",
     "docs",
