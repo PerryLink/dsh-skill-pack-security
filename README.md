@@ -11,6 +11,8 @@
 
 面向 DeepSeek Harness 的八个安全审计技能加一道自动化安装前门禁：技能教方法论，`plugin_vet` 跑机械检查，每条发现都指回对应技能章节。
 
+最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
+
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
@@ -236,7 +238,7 @@ Claude Code 生态 3000+ 技能已经证明这种形态的分发价值。DSH 的
 | `vet.maxFindingsPerCheck` | `12` | 每项检查的发现数上限 |
 | `vet.dataResponsibility` | `true` | 运行数据责任审查（可按部署禁用） |
 | `vet.externalScanners` | `true` | 当 `osv-scanner`/`npm audit` CLI 存在时编排它们；`false` 强制使用内置自计算依赖扫描 |
-| `vet.userAgent` | `dsh-skill-pack-security/2.2.25 (+https://github.com/PerryLink/dsh-skill-pack-security)` | 下载用的 user-agent |
+| `vet.userAgent` | `dsh-skill-pack-security/2.2.26 (+https://github.com/PerryLink/dsh-skill-pack-security)` | 下载用的 user-agent |
 | `vet.gate.policy` | `warn` | 安装门禁：`warn`（不阻断）或 `deny`（FAIL 时阻断） |
 
 </details>

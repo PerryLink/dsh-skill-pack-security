@@ -11,6 +11,8 @@
 
 Eight security-audit skills plus an automated pre-install gate for DeepSeek Harness: the skills teach the methodology, `plugin_vet` runs the mechanical checks, and every finding points back into a skill section.
 
+Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
@@ -55,7 +57,6 @@ owner/repo ──tarball (once)──▶ plugin_vet ──▶ license · sbom ·
 ![dsh-skill-pack-security: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
-
 
 ## Three-step setup
 
@@ -237,7 +238,7 @@ Most-used keys:
 | `vet.maxFindingsPerCheck` | `12` | Findings cap per check |
 | `vet.dataResponsibility` | `true` | Run the data-responsibility review (disable per deployment) |
 | `vet.externalScanners` | `true` | Orchestrate `osv-scanner`/`npm audit` when their CLIs are present; `false` forces the built-in self-computed dependency scan |
-| `vet.userAgent` | `dsh-skill-pack-security/2.2.25 (+https://github.com/PerryLink/dsh-skill-pack-security)` | Fetch user-agent |
+| `vet.userAgent` | `dsh-skill-pack-security/2.2.26 (+https://github.com/PerryLink/dsh-skill-pack-security)` | Fetch user-agent |
 | `vet.gate.policy` | `warn` | Install gate: `warn` (non-blocking) or `deny` (block on FAIL) |
 
 </details>

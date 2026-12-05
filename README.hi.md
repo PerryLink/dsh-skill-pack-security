@@ -11,6 +11,8 @@
 
 DeepSeek Harness के लिए आठ सुरक्षा-ऑडिट स्किल्स और एक स्वचालित प्री-इंस्टॉल गेट: स्किल्स तरीका सिखाती हैं, `plugin_vet` यांत्रिक जाँच चलाता है, और हर निष्कर्ष संबंधित स्किल अनुभाग की ओर इशारा करता है।
 
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+
 [इंस्टॉल](#तीन-चरणों-में-शुरुआत) · [कॉन्फ़िगरेशन](#कॉन्फ़िगरेशन) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
@@ -55,7 +57,6 @@ owner/repo ──tarball (1 बार)──▶ plugin_vet ──▶ license · 
 ![dsh-skill-pack-security का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
-
 
 ## तीन चरणों में शुरुआत
 
@@ -237,7 +238,7 @@ Claude Code इकोसिस्टम के 3000+ स्किल्स इ�
 | `vet.maxFindingsPerCheck` | `12` | प्रति जाँच निष्कर्ष सीमा |
 | `vet.dataResponsibility` | `true` | डेटा-उत्तरदायित्व समीक्षा चलाता है (प्रति परिनियोजन बंद करने योग्य) |
 | `vet.externalScanners` | `true` | जब `osv-scanner`/`npm audit` CLI मौजूद हों तो उन्हें संचालित करता है; `false` अंतर्निहित स्व-गणित निर्भरता स्कैन को बाध्य करता है |
-| `vet.userAgent` | `dsh-skill-pack-security/2.2.25 (+https://github.com/PerryLink/dsh-skill-pack-security)` | डाउनलोड user-agent |
+| `vet.userAgent` | `dsh-skill-pack-security/2.2.26 (+https://github.com/PerryLink/dsh-skill-pack-security)` | डाउनलोड user-agent |
 | `vet.gate.policy` | `warn` | इंस्टॉल गेट: `warn` (गैर-अवरोधक) या `deny` (FAIL पर अवरोध) |
 
 </details>

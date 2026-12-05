@@ -11,6 +11,8 @@
 
 Oito skills de auditoria de segurança mais um portão automático de pré-instalação para o DeepSeek Harness: as skills ensinam a metodologia, o `plugin_vet` executa as verificações mecânicas e cada achado aponta de volta para a seção da skill correspondente.
 
+Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+
 [Instalar](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
@@ -55,7 +57,6 @@ owner/repo ──tarball (1x)──▶ plugin_vet ──▶ license · sbom · c
 ![dsh-skill-pack-security: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
-
 
 ## Instalação em três passos
 
@@ -237,7 +238,7 @@ Chaves mais usadas:
 | `vet.maxFindingsPerCheck` | `12` | Limite de achados por verificação |
 | `vet.dataResponsibility` | `true` | Executa a revisão de responsabilidade de dados (desativável por implantação) |
 | `vet.externalScanners` | `true` | Orquestra `osv-scanner`/`npm audit` quando seus CLIs estão presentes; `false` força a varredura de dependências autocalculada |
-| `vet.userAgent` | `dsh-skill-pack-security/2.2.25 (+https://github.com/PerryLink/dsh-skill-pack-security)` | User-agent de download |
+| `vet.userAgent` | `dsh-skill-pack-security/2.2.26 (+https://github.com/PerryLink/dsh-skill-pack-security)` | User-agent de download |
 | `vet.gate.policy` | `warn` | Portão de instalação: `warn` (não bloqueante) ou `deny` (bloqueia em FAIL) |
 
 </details>
