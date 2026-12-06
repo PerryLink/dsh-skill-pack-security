@@ -45,7 +45,8 @@
   "dsh": {
     "manifestVersion": 1,
     "bundle": {
-      "patch": "./provider/cordis.patch.yml"
+      "patch": "./provider/cordis.patch.yml",
+      "listedByDefault": false
     }
   },
   "dshWorkshop": {
