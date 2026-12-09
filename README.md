@@ -27,14 +27,14 @@
 [![Gitee](https://img.shields.io/badge/Gitee-mirror-C71D23?style=flat-square&labelColor=2B3245&logo=gitee)](https://gitee.com/perrylink/dsh-skill-pack-security)
 
 ```sh
-dsh plugin --profile <name> add dsh-skill-pack-security
+dsh plugin --profile <name> add dsh-security-pack
 ```
 
 </div>
 
 <sub>社区插件，与 DeepSeek 官方无关。唯一仓库：<https://github.com/PerryLink/dsh-skill-pack-security>（Gitee 为镜像）。</sub>
 
-<sub>本项目已迁移至 **[dsh-security-pack](https://github.com/PerryLink/dsh-security-pack)**：本仓库保留为索引/备份，新工作在新仓库进行；旧 npm 包 `@perrylink/dsh-skill-pack-security-provider` 已弃用。</sub>
+> ⚠️ **本仓库已归档** — 本项目已迁移至 **[dsh-security-pack](https://github.com/PerryLink/dsh-security-pack)**：本仓库保留为索引/备份，新工作在新仓库进行；旧 npm 包 `@perrylink/dsh-skill-pack-security-provider` 已弃用。
 
 ## 它是什么
 
@@ -64,9 +64,9 @@ owner/repo ──tarball(1 次)──▶ plugin_vet ──▶ license · sbom ·
 
    ```sh
    # git 通道（最新 main）
-   dsh plugin --profile web add github:PerryLink/dsh-skill-pack-security
+   dsh plugin --profile web add github:PerryLink/dsh-security-pack
    # npm 通道（发布版本，带 provenance）
-   dsh plugin --profile web add @perrylink/dsh-skill-pack-security-provider
+   dsh plugin --profile web add dsh-security-pack
    # tarball 通道：在 provider/ 里 pnpm pack 之后
    dsh plugin --profile web add ./@perrylink-dsh-skill-pack-security-provider-<version>.tgz
    ```
@@ -331,7 +331,7 @@ profile patch 覆盖示例：
 - [OpenSSF Scorecard 报告](https://securityscorecards.dev/viewer/?uri=github.com/PerryLink/dsh-skill-pack-security)（由 [.github/workflows/scorecard.yml](.github/workflows/scorecard.yml) 驱动）
 - [dsh-plugin-doctor 静态体检](.github/workflows/plugin-doctor.yml)（每次 push/PR 按 SPEC 的 R+K 判据跑一遍）
 - [DSH Market](https://dsh.market/)（已上架）
-- **1024 商店渠道**：先 `npm i -g dsh1024`，再 `dsh1024 plugin --profile web add dsh-skill-pack-security`（计入 [deepseek1024.com](https://deepseek1024.com) 安装排行）
+- **1024 商店渠道**：先 `npm i -g dsh1024`，再 `dsh1024 plugin --profile web add dsh-security-pack`（计入 [deepseek1024.com](https://deepseek1024.com) 安装排行）
 - [生态实测知识库](https://perrylink.github.io/dsh-plugin-guide/)：插件开发指南 · 选型实测数据 · 维护取舍判据
 
 ### 路线图

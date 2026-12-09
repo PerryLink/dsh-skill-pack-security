@@ -27,14 +27,14 @@ Oito skills de auditoria de segurança mais um portão automático de pré-insta
 [![Gitee](https://img.shields.io/badge/Gitee-mirror-C71D23?style=flat-square&labelColor=2B3245&logo=gitee)](https://gitee.com/perrylink/dsh-skill-pack-security)
 
 ```sh
-dsh plugin --profile <name> add dsh-skill-pack-security
+dsh plugin --profile <name> add dsh-security-pack
 ```
 
 </div>
 
 <sub>Plugin da comunidade, sem afiliação com a DeepSeek. Repositório canônico: <https://github.com/PerryLink/dsh-skill-pack-security> (o Gitee é um espelho).</sub>
 
-<sub>Este projeto mudou para **[dsh-security-pack](https://github.com/PerryLink/dsh-security-pack)**: este repositório fica como índice e backup e o trabalho novo acontece lá; o pacote npm antigo `@perrylink/dsh-skill-pack-security-provider` está obsoleto.</sub>
+> ⚠️ **ARCHIVED** — Este projeto mudou para **[dsh-security-pack](https://github.com/PerryLink/dsh-security-pack)**: este repositório fica como índice e backup e o trabalho novo acontece lá; o pacote npm antigo `@perrylink/dsh-skill-pack-security-provider` está obsoleto.
 
 ## O que é
 
@@ -64,9 +64,9 @@ owner/repo ──tarball (1x)──▶ plugin_vet ──▶ license · sbom · c
 
    ```sh
    # canal git (último main)
-   dsh plugin --profile web add github:PerryLink/dsh-skill-pack-security
+   dsh plugin --profile web add github:PerryLink/dsh-security-pack
    # canal npm (versões publicadas, com provenance)
-   dsh plugin --profile web add @perrylink/dsh-skill-pack-security-provider
+   dsh plugin --profile web add dsh-security-pack
    # canal tarball: após pnpm pack dentro de provider/
    dsh plugin --profile web add ./@perrylink-dsh-skill-pack-security-provider-<version>.tgz
    ```
@@ -331,7 +331,7 @@ Este plugin toca exatamente dois seams: registra o `plugin_vet` em `ctx.tools` e
 - [Relatório OpenSSF Scorecard](https://securityscorecards.dev/viewer/?uri=github.com/PerryLink/dsh-skill-pack-security) (movido por [.github/workflows/scorecard.yml](.github/workflows/scorecard.yml))
 - [Auditoria estática do dsh-plugin-doctor](.github/workflows/plugin-doctor.yml) (roda os critérios R+K da SPEC em cada push/PR)
 - [DSH Market](https://dsh.market/) (listado)
-- **Canal da loja 1024**: `npm i -g dsh1024` uma vez e depois `dsh1024 plugin --profile web add dsh-skill-pack-security` (conta para o ranking de instalações do [deepseek1024.com](https://deepseek1024.com))
+- **Canal da loja 1024**: `npm i -g dsh1024` uma vez e depois `dsh1024 plugin --profile web add dsh-security-pack` (conta para o ranking de instalações do [deepseek1024.com](https://deepseek1024.com))
 - [Base de conhecimento do ecossistema](https://perrylink.github.io/dsh-plugin-guide/) — dados medidos, não marketing: guia de desenvolvimento de plugins · dados de seleção · critérios de manutenção
 
 ### Roteiro

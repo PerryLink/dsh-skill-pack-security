@@ -27,14 +27,14 @@ DeepSeek Harness के लिए आठ सुरक्षा-ऑडिट स�
 [![Gitee](https://img.shields.io/badge/Gitee-mirror-C71D23?style=flat-square&labelColor=2B3245&logo=gitee)](https://gitee.com/perrylink/dsh-skill-pack-security)
 
 ```sh
-dsh plugin --profile <name> add dsh-skill-pack-security
+dsh plugin --profile <name> add dsh-security-pack
 ```
 
 </div>
 
 <sub>समुदाय प्लगइन, DeepSeek से कोई आधिकारिक संबंध नहीं। मुख्य रेपो: <https://github.com/PerryLink/dsh-skill-pack-security> (Gitee मिरर है)।</sub>
 
-<sub>यह प्रोजेक्ट **[dsh-security-pack](https://github.com/PerryLink/dsh-security-pack)** में स्थानांतरित हो गया है: यह रेपो सूचक/बैकअप के रूप में रहता है और नया काम वहाँ होता है; पुराना npm पैकेज `@perrylink/dsh-skill-pack-security-provider` अप्रचलित है।</sub>
+> ⚠️ **ARCHIVED** — यह प्रोजेक्ट **[dsh-security-pack](https://github.com/PerryLink/dsh-security-pack)** में स्थानांतरित हो गया है: यह रेपो सूचक/बैकअप के रूप में रहता है और नया काम वहाँ होता है; पुराना npm पैकेज `@perrylink/dsh-skill-pack-security-provider` अप्रचलित है।
 
 ## यह क्या है
 
@@ -64,9 +64,9 @@ owner/repo ──tarball (1 बार)──▶ plugin_vet ──▶ license · 
 
    ```sh
    # git चैनल (नवीनतम main)
-   dsh plugin --profile web add github:PerryLink/dsh-skill-pack-security
+   dsh plugin --profile web add github:PerryLink/dsh-security-pack
    # npm चैनल (प्रकाशित संस्करण, provenance के साथ)
-   dsh plugin --profile web add @perrylink/dsh-skill-pack-security-provider
+   dsh plugin --profile web add dsh-security-pack
    # tarball चैनल: provider/ में pnpm pack के बाद
    dsh plugin --profile web add ./@perrylink-dsh-skill-pack-security-provider-<version>.tgz
    ```
@@ -331,7 +331,7 @@ Claude Code इकोसिस्टम के 3000+ स्किल्स इ�
 - [OpenSSF Scorecard रिपोर्ट](https://securityscorecards.dev/viewer/?uri=github.com/PerryLink/dsh-skill-pack-security) ([.github/workflows/scorecard.yml](.github/workflows/scorecard.yml) द्वारा संचालित)
 - [dsh-plugin-doctor स्थैतिक ऑडिट](.github/workflows/plugin-doctor.yml) (हर push/PR पर SPEC के R+K मानदंड चलाता है)
 - [DSH Market](https://dsh.market/) (सूचीबद्ध)
-- **1024 स्टोर चैनल**: एक बार `npm i -g dsh1024`, फिर `dsh1024 plugin --profile web add dsh-skill-pack-security` ([deepseek1024.com](https://deepseek1024.com) की इंस्टॉल रैंकिंग में गिना जाता है)
+- **1024 स्टोर चैनल**: एक बार `npm i -g dsh1024`, फिर `dsh1024 plugin --profile web add dsh-security-pack` ([deepseek1024.com](https://deepseek1024.com) की इंस्टॉल रैंकिंग में गिना जाता है)
 - [इकोसिस्टम ज्ञानकोश](https://perrylink.github.io/dsh-plugin-guide/) — मापे गए आँकड़े, मार्केटिंग नहीं: प्लगइन विकास गाइड · चयन डेटा · रखरखाव मानदंड
 
 ### रोडमैप
