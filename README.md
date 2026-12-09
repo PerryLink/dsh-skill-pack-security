@@ -36,6 +36,8 @@ dsh plugin --profile <name> add dsh-security-pack
 
 > ⚠️ **本仓库已归档** — 本项目已迁移至 **[dsh-security-pack](https://github.com/PerryLink/dsh-security-pack)**：本仓库保留为索引/备份，新工作在新仓库进行；旧 npm 包 `@perrylink/dsh-skill-pack-security-provider` 已弃用。
 
+> **源码与 npm 的差异**：本归档仓的 `provider/package.json` 是 `2.2.26`；npm 上最后一个发布是 `2.2.30`（2026-11-03）。归档后不再发版，复现请以 npm tarball 为准。
+
 ## 它是什么
 
 ![dsh-skill-pack-security 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-skill-pack-security/main/docs/assets/dsh-skill-pack-security-demo.gif)
