@@ -16,7 +16,7 @@ Oito skills de auditoria de segurança mais um portão automático de pré-insta
 [Instalar](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
-[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.1.2%20%3C0.3.0-4B67B4?style=flat-square&labelColor=2B3245)](#compatibilidade)
+[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.1.2%20%3C0.4.0-4B67B4?style=flat-square&labelColor=2B3245)](#compatibilidade)
 [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-skill-pack-security/verify.yml?branch=main&label=CI&style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-skill-pack-security/actions/workflows/verify.yml)
 [![Node](https://img.shields.io/badge/node-%5E22.19%20%7C%7C%20%3E%3D24-339933?style=flat-square&labelColor=2B3245)](#compatibilidade)
 
@@ -319,7 +319,7 @@ Este plugin toca exatamente dois seams: registra o `plugin_vet` em `ctx.tools` e
 
 | Superfície | Status |
 |---|---|
-| Harness | DeepSeek Harness **`dsh-v0.2.2-rc.4`** (tag do GitHub, verificado em 2026-11-18: cadeia de portões completa + instalação de perfil de fumaça). Linha de dependência npm: `@deepseek-ai/dsh` **0.1.5-rc.2** (peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.2.2-0 <0.3.0`). O envelope de sessão mantém seu campo ignorable apenas por compatibilidade de leitura de logs salvos — o Session.append continua sem conseguir estampá-lo, então o comportamento do portão de auditoria não muda. |
+| Harness | DeepSeek Harness **`dsh-v0.2.2-rc.4`** (tag do GitHub, verificado em 2026-11-18: cadeia de portões completa + instalação de perfil de fumaça). Linha de dependência npm: `@deepseek-ai/dsh` **0.1.5-rc.2** (peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0`). O envelope de sessão mantém seu campo ignorable apenas por compatibilidade de leitura de logs salvos — o Session.append continua sem conseguir estampá-lo, então o comportamento do portão de auditoria não muda. |
 | Node | `^22.19.0 \|\| >=24.0.0` (o runtime do DeepSeek Harness) |
 | Plataformas | Todas (as skills são conteúdo; o provider é um plugin de host). O CI roda as 25 verificações em Ubuntu e Windows |
 | Modelo | Qualquer (as skills carregam sob demanda pela ferramenta `skill`; o `plugin_vet` é determinístico) |
